@@ -25,6 +25,14 @@ npm run build
 - `src/data/` holds editable portfolio content, including skills, education, projects, experience, contact details, and learning goals.
 - `src/assets/` contains the supplied brand artwork.
 
+## Motion and interactions
+
+- The hero particle canvas responds gently to pointer movement and pauses when the hero is off-screen.
+- Section reveals, route transitions, astronaut parallax, skill-icon motion, magnetic calls to action, and project-card tilt use Framer Motion.
+- The custom cursor is limited to fine pointers and is disabled for reduced-motion preferences.
+- The hero terminal accepts `help`, `about`, `skills`, `projects`, `contact`, and `clear`. It displays portfolio information only; it does not execute shell commands.
+- Existing layout, logo artwork, palette, and typography are retained. Motion effects honor `prefers-reduced-motion`.
+
 ## Personalize the content
 
 - Update the biography, email, and profile URLs in `src/data/contact.js`.

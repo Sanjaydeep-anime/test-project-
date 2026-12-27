@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
+import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { useLocation } from 'react-router-dom'
 import logo from '../assets/defthsan-navbar-logo.png'
+import { Button } from './Button.jsx'
 
 const links = [
   { href: '#home', label: 'Home' },
@@ -17,6 +19,7 @@ export function Navbar() {
   const [activeSection, setActiveSection] = useState('home')
   const location = useLocation()
   const isHome = location.pathname === '/'
+  const reduceMotion = useReducedMotion()
 
   useEffect(() => {
     if (!isHome || !('IntersectionObserver' in window)) return undefined
@@ -42,6 +45,7 @@ export function Navbar() {
     <header className="site-header">
       <nav className="page-shell nav-inner" aria-label="Main navigation">
         <a className="brand" href={sectionHref('#home')} onClick={() => setMenuOpen(false)} aria-label="defthsan, home">
+          <span className="brand-geometry" aria-hidden="true"><i /></span>
           <img className="brand-logo navbar-logo" src={logo} alt="" width="768" height="768" />
         </a>
 
@@ -60,20 +64,23 @@ export function Navbar() {
           {links.map(({ href, label }) => {
             const sectionId = href.slice(1)
             return (
-              <a
+              <motion.a
                 key={href}
                 href={sectionHref(href)}
                 className={isHome && activeSection === sectionId ? 'is-active' : ''}
                 aria-current={isHome && activeSection === sectionId ? 'location' : undefined}
                 onClick={() => setMenuOpen(false)}
+                whileHover={reduceMotion ? undefined : { y: -2 }}
+                whileTap={reduceMotion ? undefined : { scale: .98 }}
+                transition={{ duration: reduceMotion ? 0 : .16 }}
               >
                 {label}
-              </a>
+              </motion.a>
             )
           })}
-          <a className="nav-cta" href={sectionHref('#contact')} onClick={() => setMenuOpen(false)}>
+          <Button className="nav-cta" href={sectionHref('#contact')} variant="secondary" onClick={() => setMenuOpen(false)}>
             Let&apos;s talk <ArrowUpRight size={14} aria-hidden="true" />
-          </a>
+          </Button>
         </div>
       </nav>
     </header>

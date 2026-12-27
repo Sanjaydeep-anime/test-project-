@@ -1,6 +1,9 @@
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
 import { ArrowDown, ArrowRight, Sparkles } from 'lucide-react'
 import astronautImage from '../assets/neon-astronaut.png'
+import { Button } from './Button.jsx'
+import { DeveloperTerminal } from './DeveloperTerminal.jsx'
+import { SpaceParticles } from './SpaceParticles.jsx'
 
 export function Hero() {
   const reduceMotion = useReducedMotion()
@@ -10,6 +13,7 @@ export function Hero() {
   return (
     <section className="hero-section" id="home" aria-labelledby="hero-title">
       <div className="star-field" aria-hidden="true" />
+      <SpaceParticles />
       <div className="hero-nebula" aria-hidden="true" />
       <div className="hero-planet" aria-hidden="true" />
       <div className="page-shell hero-inner">
@@ -31,12 +35,13 @@ export function Hero() {
           </p>
           <p className="hero-status"><span aria-hidden="true" /> Currently learning &amp; building.</p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#projects">
+            <Button href="#projects" variant="primary">
               Explore my work <ArrowRight size={16} aria-hidden="true" />
-            </a>
-            <a className="button button-secondary" href="#contact">
+            </Button>
+            <Button href="#contact" variant="secondary">
               Let&apos;s connect <Sparkles size={15} aria-hidden="true" />
-            </a>
+            </Button>
+            <DeveloperTerminal />
           </div>
         </motion.div>
 

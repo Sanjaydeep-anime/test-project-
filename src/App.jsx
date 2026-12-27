@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom'
 import { BackToTop } from './components/BackToTop.jsx'
+import { CustomCursor } from './components/CustomCursor.jsx'
 import { Footer } from './components/Footer.jsx'
 import { Navbar } from './components/Navbar.jsx'
 import { Home } from './pages/Home.jsx'
@@ -62,6 +63,7 @@ function AppLayout() {
       </AnimatePresence>
       <Footer />
       <BackToTop />
+      <CustomCursor />
     </>
   )
 }

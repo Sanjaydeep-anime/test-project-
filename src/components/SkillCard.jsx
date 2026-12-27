@@ -1,3 +1,4 @@
+import { motion, useReducedMotion } from 'framer-motion'
 import { Braces, Code2, Database, GitBranch, Layers3, Sparkles } from 'lucide-react'
 import {
   siCss,
@@ -43,11 +44,18 @@ const brandIcons = {
 
 export function SkillCard({ group, index = 0 }) {
   const Icon = icons[group.icon] || Layers3
+  const reduceMotion = useReducedMotion()
 
   return (
     <article className={`skill-card${group.id === 'learning' ? ' skill-card-learning' : ''}`} style={{ '--card-index': index }}>
       <div className="skill-card-heading">
-        <span className="skill-icon"><Icon size={20} strokeWidth={1.7} /></span>
+        <motion.span
+          className="skill-icon"
+          whileHover={reduceMotion ? undefined : { rotate: [0, -8, 8, 0], scale: 1.08 }}
+          transition={{ duration: reduceMotion ? 0 : .42 }}
+        >
+          <Icon size={20} strokeWidth={1.7} />
+        </motion.span>
         {group.level && <span className="skill-level">{group.level}</span>}
       </div>
       <h3>{group.title}</h3>
