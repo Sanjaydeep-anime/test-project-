@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { useLocation } from 'react-router-dom'
-import logo from '../assets/defthsan-logo.png'
+import logo from '../assets/defthsan-navbar-logo.png'
 
 const links = [
   { href: '#home', label: 'Home' },
@@ -42,7 +42,7 @@ export function Navbar() {
     <header className="site-header">
       <nav className="page-shell nav-inner" aria-label="Main navigation">
         <a className="brand" href={sectionHref('#home')} onClick={() => setMenuOpen(false)} aria-label="defthsan, home">
-          <img className="brand-logo" src={logo} alt="" width="1536" height="1024" />
+          <img className="brand-logo navbar-logo" src={logo} alt="" width="768" height="768" />
         </a>
 
         <button
