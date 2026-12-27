@@ -1,0 +1,53 @@
+export const skillGroups = [
+  {
+    id: 'frontend',
+    title: 'Frontend Development',
+    intro: 'Tools I use to build interfaces for the web.',
+    icon: 'frontend',
+    level: 'Current toolkit',
+    skills: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Vite', 'Tailwind CSS'],
+  },
+  {
+    id: 'backend',
+    title: 'Backend Development',
+    intro: 'Building my backend foundations and application skills.',
+    icon: 'backend',
+    level: 'Developing',
+    skills: [
+      { name: 'Node.js', status: 'Developing' },
+      'SQL',
+      'REST APIs',
+      'CRUD operations',
+      'Backend application development',
+    ],
+  },
+  {
+    id: 'programming',
+    title: 'Programming Languages',
+    intro: 'Languages I use and continue to practice.',
+    icon: 'programming',
+    skills: ['JavaScript', { name: 'Python', status: 'Beginner' }],
+  },
+  {
+    id: 'design',
+    title: 'UI/UX Design',
+    intro: 'Design practices and tools for usable, responsive experiences.',
+    icon: 'design',
+    skills: ['Figma', 'Adobe Photoshop', 'UI/UX design', 'Responsive web design', 'Wireframing'],
+  },
+  {
+    id: 'tools',
+    title: 'Tools & Technologies',
+    intro: 'Everyday tools for writing, managing, and shipping code.',
+    icon: 'tools',
+    skills: ['Visual Studio Code', 'Git', 'GitHub', 'npm', 'Vite'],
+  },
+  {
+    id: 'learning',
+    title: 'Currently Learning',
+    intro: 'Topics I am actively exploring—these are learning goals, not claimed expertise.',
+    icon: 'learning',
+    level: 'Exploring',
+    skills: ['Advanced React.js', 'Advanced Python', 'Laravel', 'Cloud computing', 'Cybersecurity', 'Machine learning', 'Data engineering'],
+  },
+]
