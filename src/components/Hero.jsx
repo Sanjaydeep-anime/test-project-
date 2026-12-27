@@ -68,14 +68,16 @@ export function Hero() {
               animate={{
                 opacity: 1,
                 scale: 1,
-                y: reduceMotion ? 0 : [0, -12, 0],
-                rotate: reduceMotion ? 0 : [-4, -2, -4],
+                x: reduceMotion ? 0 : [0, 10, -7, 8, 0],
+                y: reduceMotion ? 0 : [0, -26, -8, -22, 0],
+                rotate: reduceMotion ? 0 : [-6, -1, 5, 0, -6],
               }}
               transition={{
                 opacity: { duration: .75, delay: .16 },
                 scale: { duration: .75, delay: .16 },
-                y: { duration: 6.4, repeat: reduceMotion ? 0 : Infinity, ease: 'easeInOut' },
-                rotate: { duration: 6.4, repeat: reduceMotion ? 0 : Infinity, ease: 'easeInOut' },
+                x: { duration: 7.5, repeat: reduceMotion ? 0 : Infinity, ease: 'easeInOut' },
+                y: { duration: 7.5, repeat: reduceMotion ? 0 : Infinity, ease: 'easeInOut' },
+                rotate: { duration: 7.5, repeat: reduceMotion ? 0 : Infinity, ease: 'easeInOut' },
               }}
             />
           </motion.div>
