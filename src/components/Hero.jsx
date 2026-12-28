@@ -23,23 +23,23 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: reduceMotion ? 0 : 0.8, ease: 'easeOut' }}
         >
-          <p className="hero-intro">HELLO, I&apos;M <span>SAN</span></p>
-          <p className="hero-overline">Software Developer <i>/</i> Software Engineering Student</p>
-          <h1 className="hero-title" id="hero-title">
-            <span>Building</span>
-            <span className="hero-title-accent">Digital Experiences</span>
-            <span>Through Code.</span>
+          <p className="hero-intro">HELLO, I&apos;M <span>DEFTHSAN</span></p>
+          <p className="hero-overline">Software engineering student <i>/</i> Digital builder</p>
+          <h1 className="hero-title" id="hero-title" aria-label="Engineering ideas into digital experiences.">
+            <span>Engineering ideas</span>
+            <span className="hero-title-accent">into digital</span>
+            <span>experiences.</span>
           </h1>
           <p className="hero-description">
-            I&apos;m a software engineering student passionate about creating modern web applications, exploring emerging technologies and solving real-world problems through code.
+            I&apos;m a software engineering student exploring modern web technologies and building thoughtful, useful digital experiences.
           </p>
           <p className="hero-status"><span aria-hidden="true" /> Currently learning &amp; building.</p>
           <div className="hero-actions">
             <Button href="#projects" variant="primary">
-              Explore my work <ArrowRight size={16} aria-hidden="true" />
+              Explore My Work <ArrowRight size={16} aria-hidden="true" />
             </Button>
             <Button href="#contact" variant="secondary">
-              Let&apos;s connect <Sparkles size={15} aria-hidden="true" />
+              Let&apos;s Connect <Sparkles size={15} aria-hidden="true" />
             </Button>
             <DeveloperTerminal />
           </div>

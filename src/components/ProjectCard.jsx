@@ -3,7 +3,7 @@ import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { ProjectVisual } from './ProjectVisual.jsx'
 
-export function ProjectCard({ project }) {
+export function ProjectCard({ project, featured = false }) {
   const reduceMotion = useReducedMotion()
   const rawRotateX = useMotionValue(0)
   const rawRotateY = useMotionValue(0)
@@ -26,7 +26,7 @@ export function ProjectCard({ project }) {
 
   return (
     <motion.article
-      className="project-card"
+      className={`project-card${featured ? ' project-card-featured' : ''}`}
       onPointerMove={handlePointerMove}
       onPointerLeave={resetTilt}
       style={reduceMotion ? undefined : { rotateX, rotateY, transformPerspective: 1000 }}
@@ -53,6 +53,9 @@ export function ProjectCard({ project }) {
             <a className="text-link" href={project.repoUrl} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={16} /></a>
           ) : (
             <span className="link-placeholder">GitHub link to add</span>
+          )}
+          {project.demoUrl && (
+            <a className="text-link" href={project.demoUrl} target="_blank" rel="noreferrer">Live preview <ArrowUpRight size={16} /></a>
           )}
         </div>
       </div>
