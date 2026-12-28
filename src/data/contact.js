@@ -1,7 +1,7 @@
 export const contactDetails = {
   email: 'your.email@example.com',
   emailIsPlaceholder: true,
-  githubUrl: '',
+  githubUrl: 'https://github.com/defthsan/My-Portfolio/tree/main',
   linkedinUrl: '',
   instagramUrl: '',
 }

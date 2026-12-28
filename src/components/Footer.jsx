@@ -1,5 +1,5 @@
 import { ArrowUpRight, BriefcaseBusiness, GitBranch, Mail } from 'lucide-react'
-import logo from '../assets/defthsan-logo.png'
+import logo from '../assets/defthsan-navbar-logo.png'
 import { contactDetails } from '../data/contact.js'
 
 const footerLinks = [

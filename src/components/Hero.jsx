@@ -55,31 +55,24 @@ export function Hero() {
           <div className="planet-orbit" aria-hidden="true" />
           <div className="orbit-dash" aria-hidden="true" />
           <motion.div className="astronaut-wrap" style={reduceMotion ? undefined : { y: astronautParallax }}>
-            <motion.img
-              className="astronaut-image"
-              src={astronautImage}
-              alt="Neon astronaut tumbling through space"
-              width={1305}
-              height={1206}
-              fetchPriority="high"
-              decoding="async"
-              draggable="false"
-              initial={reduceMotion ? false : { opacity: 0, scale: .96 }}
-              animate={{
-                opacity: 1,
-                scale: 1,
-                x: reduceMotion ? 0 : [0, 10, -7, 8, 0],
-                y: reduceMotion ? 0 : [0, -26, -8, -22, 0],
-                rotate: reduceMotion ? 0 : [-6, -1, 5, 0, -6],
-              }}
-              transition={{
-                opacity: { duration: .75, delay: .16 },
-                scale: { duration: .75, delay: .16 },
-                x: { duration: 7.5, repeat: reduceMotion ? 0 : Infinity, ease: 'easeInOut' },
-                y: { duration: 7.5, repeat: reduceMotion ? 0 : Infinity, ease: 'easeInOut' },
-                rotate: { duration: 7.5, repeat: reduceMotion ? 0 : Infinity, ease: 'easeInOut' },
-              }}
-            />
+            <div className="astronaut-float">
+              <motion.img
+                className="astronaut-image"
+                src={astronautImage}
+                alt="Neon astronaut tumbling through space"
+                width={1305}
+                height={1206}
+                fetchPriority="high"
+                decoding="async"
+                draggable="false"
+                initial={reduceMotion ? false : { opacity: 0, scale: .96 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{
+                  opacity: { duration: .75, delay: .16 },
+                  scale: { duration: .75, delay: .16 },
+                }}
+              />
+            </div>
           </motion.div>
           <div className="art-caption" aria-hidden="true">
             <strong>Curiosity, in orbit</strong>
